@@ -1,0 +1,14 @@
+apple_blackrot
+apple_healthy
+corn_gray_leaf_spot
+corn_healthy
+grape_healthy
+grape_black_rot
+pepper_bell_bacterial_spot
+pepper_bell_healty
+potato_early_blight
+potato_healty
+potato_late_blight
+tomato_early_blight
+tomato_healthy
+tomato_late_blight

@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "125399135546",
+    "firebase_url": "https://plantcare-785aa-default-rtdb.firebaseio.com",
+    "project_id": "plantcare-785aa",
+    "storage_bucket": "plantcare-785aa.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:125399135546:android:3d5645138a0f4e93780c03",
+        "android_client_info": {
+          "package_name": "com.example.upkeepplants"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFokCw17FN-PeA_qxVLxJBP9oz-jPRaOs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
